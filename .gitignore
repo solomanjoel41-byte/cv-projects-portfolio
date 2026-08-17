@@ -1,0 +1,17 @@
+# Java
+*.class
+out/
+target/
+
+# C
+*.o
+*.out
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
